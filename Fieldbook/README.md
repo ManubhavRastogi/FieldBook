@@ -1,57 +1,73 @@
 # Fieldbook
 
-Fieldbook is an iOS 17+ SwiftUI app for logging shop visits offline. A single SQLite write saves the visit, its optional photo and its pending delivery state.
+Fieldbook is an offline-first iPhone app for logging shop visits. Record an outcome, add a note or photo, and save the visit even when you have no signal. Today’s log shows which visits are still waiting to sync.
 
-**“Synced” means the local demo accepted the visit.** The app has no remote server. The demo deliberately fails each visit’s first delivery attempt so you can observe a retry.
+**iOS 17+** · **SwiftUI** · **MVVM** · **SQLite** · **XCTest**
 
-## Run the app
+## Screenshots
 
-1. Open [Fieldbook.xcodeproj](Fieldbook.xcodeproj) in Xcode. Select the Fieldbook scheme and an iPhone simulator running iOS 17 or later.
-2. Press **⌘R**, choose **Log a visit**, enter a shop name and choose an outcome. Notes and photos are optional.
-3. Tap **Save visit**. Keep the app active and online. The row initially shows **Saved on phone · Pending sync**. The first retry becomes eligible after five seconds. A later refresh should show **Synced**.
+| Log a visit | Pending sync | Synced visits |
+| :---: | :---: | :---: |
+| <img src="Documentation/Screenshots/visit-form.png" width="240" alt="Visit form with shop name, outcome, optional note and photo fields"> | <img src="Documentation/Screenshots/pending.png" width="240" alt="Today’s log showing a visit saved on the phone and waiting for sync"> | <img src="Documentation/Comparison/rows-after.png" width="240" alt="Today’s log showing two synced visits and a reminder to return Friday"> |
 
-The original and refactored apps share a bundle identifier. Use separate simulators to compare them with independent data. A fresh installation starts empty.
+> [!NOTE]
+> **Sync is simulated on the device.** The demo rejects the first delivery attempt for each visit and accepts the next. No visit data leaves the phone. “Synced” means the demo acknowledged the visit.
 
-## Where to start reading
+## What you can do
 
-| Your question | Start here |
-| --- | --- |
-| What was verified and what remains? | [Final review](Documentation/FinalReview.md) covers the builds, simulator checks, compatibility and performance. |
-| Where did the code in the original two files go? | [Refactoring guide](Documentation/RefactoringGuide.md) maps the old methods to their replacements and compares Swift excerpts. |
-| Which file should I edit? | [Architecture](Documentation/Architecture.md) explains who owns each piece of state and where the dependencies connect. |
-| Why is a saved visit still pending? | [Data flow](Documentation/DataFlow.md) traces a visit through saving, reconnecting, retrying and crossing midnight. |
+- **Log a visit offline.** Enter the shop name and select an outcome. SQLite saves the visit, optional photo and pending status together.
+- **Attach a shop photo.** Fieldbook corrects orientation, limits the longer edge to 960 pixels and stores a JPEG with the visit.
+- **Review today’s visits.** Check the visit count and connection status, then browse visits from newest to oldest. The log follows the phone’s local calendar.
+- **Resume after a restart.** Pending visits keep their original IDs and retry times. Yesterday’s visits can still sync after they leave today’s log.
 
-For a first pass through the Swift code, open [FieldbookApp](App/FieldbookApp.swift), then [TodayView](App/Features/Today/TodayView.swift) and [TodayViewModel](App/Features/Today/TodayViewModel.swift). Follow one call to [refreshToday](App/Data/SQLiteVisitRepository.swift) before diving into SQL.
+## Run locally
 
-## Try the offline flow
+Use a Mac with Xcode and an iPhone simulator running iOS 17 or later. The project uses Apple frameworks and SQLite. No third-party dependencies or API keys are required.
 
-On a test phone, turn off Wi-Fi and cellular data. Save a visit and relaunch the app on the same local day. Its pending row should still be there. Restore connectivity and keep the app active. The same row should eventually show **Synced**. If the date has changed, see [how the log and delivery queue differ](Documentation/DataFlow.md).
-
-For a quick UI review, open the Xcode canvas in TodayView. The empty and populated previews use sample visits. Saving in a preview does not write to the app database.
-
-## Run the checks
-
-### In Xcode
-
-1. Open [Fieldbook.xcodeproj](Fieldbook.xcodeproj) and select the **Fieldbook** scheme.
-2. Select an installed iPhone simulator as the run destination.
-3. Press **⌘U** (Product → Test) to run all 40 XCTest cases. Use **⌘6** to open the Test navigator and run an individual suite or test.
-
-The shared scheme runs the **FieldbookTests** unit test target. All tests live in
-[FieldbookTests](FieldbookTests). When adding a test file, select only the **FieldbookTests**
-target. Each file uses `@testable import Fieldbook` to exercise the app code.
-
-[VisitStorageTests](FieldbookTests/VisitStorageTests.swift) includes the database reopen and retry
-check. It runs with the rest of the suite, using a temporary database.
-
-### Optional command-line run
-
-From the project directory, run the same suite with Xcode’s command-line tools.
-Replace the simulator name with one installed on your Mac.
+Clone the repository and open the Xcode project from Terminal.
 
 ```sh
-xcodebuild -project Fieldbook.xcodeproj -scheme Fieldbook \
-  -destination 'platform=iOS Simulator,name=iPhone 17,OS=latest' test
+git clone https://github.com/ManubhavRastogi/FieldBook.git
+cd FieldBook
+open Fieldbook/Fieldbook.xcodeproj
 ```
 
-The automated checks do not operate the photo picker, present alerts or change a device’s network settings. Use a simulator or test phone to verify those interactions.
+1. Select the **Fieldbook** scheme and an iPhone simulator, then press **⌘R**.
+2. Tap **Log a visit**, enter a shop name, select an outcome and tap **Save visit**.
+
+### Watch a retry
+
+Keep the app open and online after saving. The row initially shows **Saved on phone · Pending sync**. The first retry becomes eligible after five seconds. The active screen checks every two seconds, so the label changes to **Synced** on a subsequent refresh.
+
+To try the offline path on a test phone, disable Wi-Fi and cellular data, save a visit, then relaunch the app on the same day. The pending row should still be there. Restore connectivity and keep the app open to see the retry.
+
+## Run the tests
+
+Press **⌘U** in Xcode to run all **40 XCTest cases** in [FieldbookTests](FieldbookTests). Open the Test navigator with **⌘6** to run an individual test. The suite covers form validation, screen state, image processing, connectivity, SQLite persistence and delivery retries.
+
+<details>
+<summary>Run the same scheme from Terminal</summary>
+
+From the repository root, replace the destination with an installed iPhone simulator.
+
+```sh
+xcodebuild -project Fieldbook/Fieldbook.xcodeproj \
+  -scheme Fieldbook \
+  -destination 'platform=iOS Simulator,name=iPhone 17' \
+  test
+```
+
+</details>
+
+## Explore the code
+
+Start with [FieldbookApp](App/FieldbookApp.swift) to see how the two screens share one repository. Follow [VisitFormViewModel.save()](App/Features/LogVisit/VisitFormViewModel.swift) to see how a draft becomes a saved visit, then [SyncService.syncOne()](App/Data/SyncService.swift) to see how the app retries delivery.
+
+| Guide | What it covers |
+| --- | --- |
+| [Architecture](Documentation/Architecture.md) | State ownership, dependencies and where to make changes |
+| [Data flow](Documentation/DataFlow.md) | A visit’s path from the form to SQLite, including a retry across midnight |
+| [Refactoring guide](Documentation/RefactoringGuide.md) | Before-and-after code examples and layout comparisons |
+| [Engineering review](Documentation/FinalReview.md) | Test results, design trade-offs and performance with large photo collections |
+
+For a quick UI tour, open [TodayView](App/Features/Today/TodayView.swift) in the Xcode canvas. The empty and populated previews use sample data and leave the app database untouched.
