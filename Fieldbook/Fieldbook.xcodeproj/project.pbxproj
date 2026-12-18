@@ -1,0 +1,472 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1436A471269A6BE1BF55379D /* VisitStorageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FFB30D4F83500F24A2A /* VisitStorageTests.swift */; };
+		45BFAEB537030A6F0769C112 /* VisitFormViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FFA30D4F83500F24A2A /* VisitFormViewModelTests.swift */; };
+		5936B6B3123FE6CD44F93CC2 /* LedgerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FF430D4F83500F24A2A /* LedgerTests.swift */; };
+		66E223CD5A1E081C68FBF7A2 /* RetryPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FF730D4F83500F24A2A /* RetryPolicyTests.swift */; };
+		85D796B5E0FF673AB7672678 /* NetworkMonitorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FF530D4F83500F24A2A /* NetworkMonitorTests.swift */; };
+		A5A76E259A0A40D3362105A1 /* TodayViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FF930D4F83500F24A2A /* TodayViewModelTests.swift */; };
+		B1 /* FieldbookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1 /* FieldbookApp.swift */; };
+		B10 /* SQLiteVisitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10 /* SQLiteVisitRepository.swift */; };
+		B11 /* TodayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11 /* TodayViewModel.swift */; };
+		B12 /* VisitFormViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F12 /* VisitFormViewModel.swift */; };
+		B13 /* PhotoProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F13 /* PhotoProcessor.swift */; };
+		B14 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14 /* TodayView.swift */; };
+		B15 /* VisitFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15 /* VisitFormView.swift */; };
+		B16 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = F16 /* AppColors.swift */; };
+		B17 /* EmptyVisitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F17 /* EmptyVisitsView.swift */; };
+		B18 /* VisitRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F18 /* VisitRowView.swift */; };
+		B19 /* VisitSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F19 /* VisitSummaryView.swift */; };
+		B2 /* Ledger.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2 /* Ledger.swift */; };
+		B3 /* Visit.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3 /* Visit.swift */; };
+		B4 /* LedgerError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4 /* LedgerError.swift */; };
+		B5 /* SQLiteStatement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5 /* SQLiteStatement.swift */; };
+		B6 /* RetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6 /* RetryPolicy.swift */; };
+		B7 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7 /* NetworkMonitor.swift */; };
+		B8 /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8 /* SyncService.swift */; };
+		B9 /* TodayVisitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9 /* TodayVisitRepository.swift */; };
+		BA54B27D15FDBB0BA50D274E /* SyncServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FF830D4F83500F24A2A /* SyncServiceTests.swift */; };
+		C91891C7A6AFC14112E61AAA /* PhotoProcessorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACD7FF630D4F83500F24A2A /* PhotoProcessorTests.swift */; };
+		D929D54A938AFA9BBC7263C8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B06CBF6E4AA0DD3376D588F6 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F63605F317B7313E4DD42969 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = TT;
+			remoteInfo = Fieldbook;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B06CBF6E4AA0DD3376D588F6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		BACD7FF430D4F83500F24A2A /* LedgerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerTests.swift; sourceTree = "<group>"; };
+		BACD7FF530D4F83500F24A2A /* NetworkMonitorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitorTests.swift; sourceTree = "<group>"; };
+		BACD7FF630D4F83500F24A2A /* PhotoProcessorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoProcessorTests.swift; sourceTree = "<group>"; };
+		BACD7FF730D4F83500F24A2A /* RetryPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetryPolicyTests.swift; sourceTree = "<group>"; };
+		BACD7FF830D4F83500F24A2A /* SyncServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncServiceTests.swift; sourceTree = "<group>"; };
+		BACD7FF930D4F83500F24A2A /* TodayViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayViewModelTests.swift; sourceTree = "<group>"; };
+		BACD7FFA30D4F83500F24A2A /* VisitFormViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitFormViewModelTests.swift; sourceTree = "<group>"; };
+		BACD7FFB30D4F83500F24A2A /* VisitStorageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitStorageTests.swift; sourceTree = "<group>"; };
+		EF592DABA9BDA992FA1AE425 /* FieldbookTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FieldbookTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1 /* FieldbookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/FieldbookApp.swift; sourceTree = "<group>"; };
+		F10 /* SQLiteVisitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SQLiteVisitRepository.swift; sourceTree = "<group>"; };
+		F11 /* TodayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayViewModel.swift; sourceTree = "<group>"; };
+		F12 /* VisitFormViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitFormViewModel.swift; sourceTree = "<group>"; };
+		F13 /* PhotoProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoProcessor.swift; sourceTree = "<group>"; };
+		F14 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		F15 /* VisitFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitFormView.swift; sourceTree = "<group>"; };
+		F16 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		F17 /* EmptyVisitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyVisitsView.swift; sourceTree = "<group>"; };
+		F18 /* VisitRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitRowView.swift; sourceTree = "<group>"; };
+		F19 /* VisitSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitSummaryView.swift; sourceTree = "<group>"; };
+		F2 /* Ledger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ledger.swift; sourceTree = "<group>"; };
+		F3 /* Visit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Visit.swift; sourceTree = "<group>"; };
+		F4 /* LedgerError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerError.swift; sourceTree = "<group>"; };
+		F5 /* SQLiteStatement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SQLiteStatement.swift; sourceTree = "<group>"; };
+		F6 /* RetryPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetryPolicy.swift; sourceTree = "<group>"; };
+		F7 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		F8 /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncService.swift; sourceTree = "<group>"; };
+		F9 /* TodayVisitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayVisitRepository.swift; sourceTree = "<group>"; };
+		PR /* Fieldbook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Fieldbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9FDC23005DADD9234EE112E0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D929D54A938AFA9BBC7263C8 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5DE645DA7DF9355E36226BED /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D5849EAE03E74D791F66C2FC /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BACD7FFC30D4F83500F24A2A /* FieldbookTests */ = {
+			isa = PBXGroup;
+			children = (
+				BACD7FF430D4F83500F24A2A /* LedgerTests.swift */,
+				BACD7FF530D4F83500F24A2A /* NetworkMonitorTests.swift */,
+				BACD7FF630D4F83500F24A2A /* PhotoProcessorTests.swift */,
+				BACD7FF730D4F83500F24A2A /* RetryPolicyTests.swift */,
+				BACD7FF830D4F83500F24A2A /* SyncServiceTests.swift */,
+				BACD7FF930D4F83500F24A2A /* TodayViewModelTests.swift */,
+				BACD7FFA30D4F83500F24A2A /* VisitFormViewModelTests.swift */,
+				BACD7FFB30D4F83500F24A2A /* VisitStorageTests.swift */,
+			);
+			path = FieldbookTests;
+			sourceTree = "<group>";
+		};
+		D1 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				F3 /* Visit.swift */,
+				F6 /* RetryPolicy.swift */,
+				F9 /* TodayVisitRepository.swift */,
+			);
+			name = Domain;
+			path = App/Domain;
+			sourceTree = "<group>";
+		};
+		D2 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F2 /* Ledger.swift */,
+				F4 /* LedgerError.swift */,
+				F5 /* SQLiteStatement.swift */,
+				F8 /* SyncService.swift */,
+				F10 /* SQLiteVisitRepository.swift */,
+				D3 /* Network */,
+			);
+			name = Data;
+			path = App/Data;
+			sourceTree = "<group>";
+		};
+		D3 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				F7 /* NetworkMonitor.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		D4 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				D5 /* Today */,
+				D6 /* LogVisit */,
+			);
+			name = Features;
+			path = App/Features;
+			sourceTree = "<group>";
+		};
+		D5 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				F14 /* TodayView.swift */,
+				F11 /* TodayViewModel.swift */,
+				D8 /* Components */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		D5849EAE03E74D791F66C2FC /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				B06CBF6E4AA0DD3376D588F6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		D6 /* LogVisit */ = {
+			isa = PBXGroup;
+			children = (
+				F15 /* VisitFormView.swift */,
+				F12 /* VisitFormViewModel.swift */,
+			);
+			path = LogVisit;
+			sourceTree = "<group>";
+		};
+		D7 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F16 /* AppColors.swift */,
+				F13 /* PhotoProcessor.swift */,
+			);
+			name = Core;
+			path = App/Core;
+			sourceTree = "<group>";
+		};
+		D8 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F17 /* EmptyVisitsView.swift */,
+				F18 /* VisitRowView.swift */,
+				F19 /* VisitSummaryView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		GR = {
+			isa = PBXGroup;
+			children = (
+				F1 /* FieldbookApp.swift */,
+				D4 /* Features */,
+				D1 /* Domain */,
+				D2 /* Data */,
+				D7 /* Core */,
+				PG /* Products */,
+				BACD7FFC30D4F83500F24A2A /* FieldbookTests */,
+				5DE645DA7DF9355E36226BED /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		PG /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PR /* Fieldbook.app */,
+				EF592DABA9BDA992FA1AE425 /* FieldbookTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CD6E4A8C62757A64B6E22DD9 /* FieldbookTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 550EAFE9A134DC9CE1C155E7 /* Build configuration list for PBXNativeTarget "FieldbookTests" */;
+			buildPhases = (
+				B9ECB22CB8A8E666E65E50DB /* Sources */,
+				9FDC23005DADD9234EE112E0 /* Frameworks */,
+				12D13EA8A82B8125CAFDBEB8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				545898C38844C01BAA2DA5B8 /* PBXTargetDependency */,
+			);
+			name = FieldbookTests;
+			productName = FieldbookTests;
+			productReference = EF592DABA9BDA992FA1AE425 /* FieldbookTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		TT /* Fieldbook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = TL /* Build configuration list for PBXNativeTarget "Fieldbook" */;
+			buildPhases = (
+				SS /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fieldbook;
+			productName = Fieldbook;
+			productReference = PR /* Fieldbook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = ML /* Build configuration list for PBXProject "Fieldbook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GR;
+			productRefGroup = PG /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TT /* Fieldbook */,
+				CD6E4A8C62757A64B6E22DD9 /* FieldbookTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		12D13EA8A82B8125CAFDBEB8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B9ECB22CB8A8E666E65E50DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5936B6B3123FE6CD44F93CC2 /* LedgerTests.swift in Sources */,
+				85D796B5E0FF673AB7672678 /* NetworkMonitorTests.swift in Sources */,
+				C91891C7A6AFC14112E61AAA /* PhotoProcessorTests.swift in Sources */,
+				66E223CD5A1E081C68FBF7A2 /* RetryPolicyTests.swift in Sources */,
+				BA54B27D15FDBB0BA50D274E /* SyncServiceTests.swift in Sources */,
+				A5A76E259A0A40D3362105A1 /* TodayViewModelTests.swift in Sources */,
+				45BFAEB537030A6F0769C112 /* VisitFormViewModelTests.swift in Sources */,
+				1436A471269A6BE1BF55379D /* VisitStorageTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		SS /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1 /* FieldbookApp.swift in Sources */,
+				B2 /* Ledger.swift in Sources */,
+				B3 /* Visit.swift in Sources */,
+				B4 /* LedgerError.swift in Sources */,
+				B5 /* SQLiteStatement.swift in Sources */,
+				B6 /* RetryPolicy.swift in Sources */,
+				B7 /* NetworkMonitor.swift in Sources */,
+				B8 /* SyncService.swift in Sources */,
+				B9 /* TodayVisitRepository.swift in Sources */,
+				B10 /* SQLiteVisitRepository.swift in Sources */,
+				B11 /* TodayViewModel.swift in Sources */,
+				B12 /* VisitFormViewModel.swift in Sources */,
+				B13 /* PhotoProcessor.swift in Sources */,
+				B14 /* TodayView.swift in Sources */,
+				B15 /* VisitFormView.swift in Sources */,
+				B16 /* AppColors.swift in Sources */,
+				B17 /* EmptyVisitsView.swift in Sources */,
+				B18 /* VisitRowView.swift in Sources */,
+				B19 /* VisitSummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		545898C38844C01BAA2DA5B8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Fieldbook;
+			target = TT /* Fieldbook */;
+			targetProxy = F63605F317B7313E4DD42969 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08B42EFDFC1DDD4DC0751465 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fieldbook.takehome.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fieldbook.app/Fieldbook";
+			};
+			name = Debug;
+		};
+		C96F45F2A57FE5DAE6F3296D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fieldbook.takehome.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fieldbook.app/Fieldbook";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		MD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		MR /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		TD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fieldbook.takehome;
+				PRODUCT_NAME = Fieldbook;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		TR /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fieldbook.takehome;
+				PRODUCT_NAME = Fieldbook;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		550EAFE9A134DC9CE1C155E7 /* Build configuration list for PBXNativeTarget "FieldbookTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C96F45F2A57FE5DAE6F3296D /* Release */,
+				08B42EFDFC1DDD4DC0751465 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ML /* Build configuration list for PBXProject "Fieldbook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				MD /* Debug */,
+				MR /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		TL /* Build configuration list for PBXNativeTarget "Fieldbook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TD /* Debug */,
+				TR /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA /* Project object */;
+}
