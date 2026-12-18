@@ -1,6 +1,6 @@
 # Follow a visit from the form to “Synced”
 
-[Project home](../README.md) · [Architecture](Architecture.md) · [Compare the original](RefactoringGuide.md)
+[Project home](../../README.md) · [Architecture](Architecture.md) · [Compare the original](RefactoringGuide.md)
 
 A shop visit can be saved, visible and pending at the same time. Saving answers whether the visit is on the phone. Today’s query decides whether it appears on screen. Delivery state determines whether the demo will try to send it.
 

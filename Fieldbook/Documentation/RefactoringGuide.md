@@ -1,6 +1,6 @@
 # Comparing the original and refactored Fieldbook
 
-[Project home](../README.md) · [Architecture](Architecture.md) · [Follow a visit](DataFlow.md)
+[Project home](../../README.md) · [Architecture](Architecture.md) · [Follow a visit](DataFlow.md)
 
 Open the original `Fieldbook/_prototype/App` beside the refactored `App` directory. The original has two Swift files. The refactor has 19. A whole-folder diff mostly shows moved code, so compare by responsibility. Start with the Save button and follow the same action in both projects.
 

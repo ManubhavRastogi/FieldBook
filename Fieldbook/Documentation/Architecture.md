@@ -1,6 +1,6 @@
 # Where Fieldbook keeps its state
 
-[Project home](../README.md) · [Follow a visit](DataFlow.md) · [Compare the original](RefactoringGuide.md)
+[Project home](../../README.md) · [Follow a visit](DataFlow.md) · [Compare the original](RefactoringGuide.md)
 
 Start at [FieldbookApp](../App/FieldbookApp.swift). It creates one SQLite repository, one network monitor and one Today view model. The visit form gets a fresh draft each time its sheet opens. Both screens use the same repository, so a saved visit can appear immediately in Today.
 

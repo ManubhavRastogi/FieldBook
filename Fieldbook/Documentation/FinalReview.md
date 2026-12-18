@@ -1,6 +1,6 @@
 # Fieldbook engineering review
 
-[Project home](../README.md) · [Code comparison](RefactoringGuide.md) · [Data flow](DataFlow.md)
+[Project home](../../README.md) · [Code comparison](RefactoringGuide.md) · [Data flow](DataFlow.md)
 
 ## Scope and verdict
 
